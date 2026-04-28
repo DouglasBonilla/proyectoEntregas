@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\interfaces\\irepartidordal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\interfaces\\irepartidordal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\metodosdal\\usuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\metodosdal\\usuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\interfaces\\iusuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\interfaces\\iusuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22701816-A93F-2CDE-1524-F423E4ACDE8E}|SistemaEntregas.Entidades\\SistemaEntregas.Entidades.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22701816-A93F-2CDE-1524-F423E4ACDE8E}|SistemaEntregas.Entidades\\SistemaEntregas.Entidades.csproj|solutionrelative:sistemaentregas.entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\interfaces\\irutadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\interfaces\\irutadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 337,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IRepartidorDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IRepartidorDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\Interfaces\\IRepartidorDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IRepartidorDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\Interfaces\\IRepartidorDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T07:27:45.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUsuarioDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IUsuarioDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\Interfaces\\IUsuarioDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IUsuarioDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\Interfaces\\IUsuarioDAL.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:50:03.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Entidades\\Usuario.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Entidades\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Entidades\\Usuario.cs",
+              "RelativeToolTip": "SistemaEntregas.Entidades\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:49:49.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\UsuarioDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\MetodosDAL\\UsuarioDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\UsuarioDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\MetodosDAL\\UsuarioDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:47:48.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IRutaDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IRutaDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\Interfaces\\IRutaDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IRutaDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\Interfaces\\IRutaDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:44:39.661Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

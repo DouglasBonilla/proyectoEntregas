@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SistemaEntregas.Datos/SistemaEntregas.Datos.csproj" />
+  <Project Path="SistemaEntregas.Entidades/SistemaEntregas.Entidades.csproj" />
+  <Project Path="SistemaEntregas.WinForms/SistemaEntregas.WinForms.csproj" />
+</Solution>
