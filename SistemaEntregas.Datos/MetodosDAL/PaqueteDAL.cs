@@ -46,6 +46,15 @@ namespace SistemaEntregas.Datos.MetodosDAL
             cmd.ExecuteNonQuery();
         }
 
+        public void Eliminar(int id)
+        {
+            using SqlConnection cn = new(ConexionDb.Cadena);
+            cn.Open();
+            using SqlCommand cmd = new("DELETE FROM Paquetes WHERE Id = @Id", cn);
+            cmd.Parameters.AddWithValue("@Id", id);
+            cmd.ExecuteNonQuery();
+        }
+
         public bool ExisteCodigo(string codigo)
         {
             using SqlConnection cn = new(ConexionDb.Cadena);

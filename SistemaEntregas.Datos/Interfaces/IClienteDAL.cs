@@ -7,7 +7,7 @@ namespace SistemaEntregas.Datos.Interfaces
     {
         void Guardar(Cliente cliente);
         void Editar(Cliente cliente);
-        void Eliminar(int id);
+        bool Eliminar(int id);
         DataTable Listar();
         Cliente? ObtenerPorId(int id);
         bool TienePaquetesRelacionados(int clienteId);

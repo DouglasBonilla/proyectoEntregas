@@ -5,7 +5,7 @@ namespace SistemaEntregas.Datos.Interfaces
 {
     public interface IRutaDAL
     {
-        void Guardar(Ruta ruta);
+        int Guardar(Ruta ruta);
         void Editar(Ruta ruta);
         void Eliminar(int id);
         void FinalizarRuta(int id);

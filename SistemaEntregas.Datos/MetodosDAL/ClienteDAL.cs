@@ -30,16 +30,23 @@ namespace SistemaEntregas.Datos.MetodosDAL
             cmd.ExecuteNonQuery();
         }
 
-        public void Eliminar(int id)
+        public bool Eliminar(int id)
         {
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
+
+            // Asegúrate de que el nombre de la tabla sea correcto (ej: Clientes)
             const string SQL = "DELETE FROM Clientes WHERE Id = @Id";
 
             using SqlCommand cmd = new(SQL, cn);
             cmd.Parameters.Add("@Id", SqlDbType.Int).Value = id;
 
-            cmd.ExecuteNonQuery();
+            // ExecuteNonQuery devuelve la cantidad de filas afectadas en SQL
+            int filasAfectadas = cmd.ExecuteNonQuery();
+
+            // Si filasAfectadas es 1 (o más), devuelve true (éxito)
+            // Si es 0 (no encontró el ID), devuelve false
+            return filasAfectadas > 0;
         }
 
         public void Guardar(Cliente cliente)
@@ -61,12 +68,15 @@ namespace SistemaEntregas.Datos.MetodosDAL
 
         public DataTable Listar()
         {
-            DataTable dt = new();
+            DataTable dt = new DataTable();
             using SqlConnection cn = new(ConexionDb.Cadena);
-            const string SQL = "SELECT Id, Nombre, Apellido, Telefono, Correo, Direccion FROM Clientes";
+            cn.Open();
 
-            using SqlDataAdapter adp = new(SQL, cn);
-            adp.Fill(dt);
+            // Creamos la columna 'NombreCompleto' uniendo Nombre y Apellido
+            const string SQL = "SELECT Id, (Nombre + ' ' + Apellido) AS NombreCompleto FROM Clientes";
+
+            using SqlDataAdapter da = new SqlDataAdapter(SQL, cn);
+            da.Fill(dt);
             return dt;
         }
 

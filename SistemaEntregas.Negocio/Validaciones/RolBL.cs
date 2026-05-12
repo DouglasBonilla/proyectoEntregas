@@ -9,7 +9,7 @@ using System.Text;
 
 namespace SistemaEntregas.Negocio.Validaciones
 {
-    internal class RolBL : IRolBL
+    public class RolBL : IRolBL
     {
         private readonly IRolDAL _rolDAL;
 
@@ -36,13 +36,7 @@ namespace SistemaEntregas.Negocio.Validaciones
             _rolDAL.Editar(rol);
         }
 
-        public void Eliminar(int id)
-        {
-            if (id <= 0)
-                throw new BussinesException("El rol seleccionado no es valido");
-
-        }
-
+ 
 
         public void Guardar(Rol rol)
         {
@@ -68,6 +62,18 @@ namespace SistemaEntregas.Negocio.Validaciones
                 throw new BussinesException("El rol seleccionado no es valido");
 
             return _rolDAL.ObtenerPorId(id);
+        }
+
+        public void Eliminar(int id)
+        {
+            if (id <= 0)
+                throw new BussinesException("El rol seleccionado no es válido");
+
+            // Ahora esto funcionará porque el DAL ya no es void
+            bool exito = _rolDAL.Eliminar(id);
+
+            if (!exito)
+                throw new BussinesException("No se pudo eliminar el registro. Es posible que ya no exista.");
         }
     }
 }

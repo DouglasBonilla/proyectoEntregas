@@ -9,9 +9,10 @@ namespace SistemaEntregas.Datos.Interfaces
     public interface IUsuarioDAL
     {
         void Guardar(Usuario usuario);
-        void Editar(Usuario usuario);
-        void Eliminar(int id);
+        bool Editar(Usuario usuario, bool actualizarPassword);
+        bool Eliminar(int id);
         DataTable Listar();
+        Usuario ObtenerPorId(int id);
         Usuario? Login(string nombreUsuario, string clave); 
         bool ExisteNombreUsuario(string nombreUsuario, int? excluirId = null);
     }

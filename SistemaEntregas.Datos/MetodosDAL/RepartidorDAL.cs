@@ -31,7 +31,7 @@ namespace SistemaEntregas.Datos.MetodosDAL
             cmd.ExecuteNonQuery();
         }
 
-        public void Eliminar(int id)
+        public bool Eliminar(int id)
         {
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
@@ -40,7 +40,11 @@ namespace SistemaEntregas.Datos.MetodosDAL
             using SqlCommand cmd = new(SQL, cn);
             cmd.Parameters.Add("@Id", SqlDbType.Int).Value = id;
 
-            cmd.ExecuteNonQuery();
+            // Guardamos el resultado: devuelve el número de filas afectadas
+            int filasAfectadas = cmd.ExecuteNonQuery();
+
+            // Retorna true si se eliminó al menos una fila
+            return filasAfectadas > 0;
         }
 
         public void Guardar(Repartidor repartidor)
@@ -74,13 +78,15 @@ namespace SistemaEntregas.Datos.MetodosDAL
 
         public DataTable ListarDisponibles()
         {
-            DataTable dt = new();
+            DataTable dt = new DataTable();
             using SqlConnection cn = new(ConexionDb.Cadena);
-            // Filtramos solo los repartidores donde Activo es true (1)
-            const string SQL = "SELECT Id, (Nombre + ' ' + Apellido) as NombreCompleto FROM Repartidores WHERE Activo = 1";
+            cn.Open();
 
-            using SqlDataAdapter adp = new(SQL, cn);
-            adp.Fill(dt);
+            // Creamos 'NombreCompleto' uniendo Nombre y Apellido
+            const string SQL = "SELECT Id, (Nombre + ' ' + Apellido) AS NombreCompleto FROM Repartidores WHERE Activo = 1";
+
+            using SqlDataAdapter da = new SqlDataAdapter(SQL, cn);
+            da.Fill(dt);
             return dt;
         }
 

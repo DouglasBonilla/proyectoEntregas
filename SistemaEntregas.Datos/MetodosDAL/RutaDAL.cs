@@ -7,27 +7,34 @@ namespace SistemaEntregas.Datos.MetodosDAL
 {
     public class RutaDAL : IRutaDAL
     {
-        public void Guardar(Ruta ruta)
+        public int Guardar(Ruta ruta)
         {
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
-            const string SQL = @"INSERT INTO Ruta (FechaRuta, Departamento, RepartidorId, EnlaceGoogleMaps) 
-                                 VALUES (@Fecha, @Depto, @RepartidorId, @Enlace)";
+
+            const string SQL = @"INSERT INTO Rutas (FechaRuta, Departamento, RepartidorId, EnlaceGoogleMaps) 
+                         VALUES (@Fecha, @Depto, @RepId, @Maps);
+                         SELECT SCOPE_IDENTITY();";
 
             using SqlCommand cmd = new(SQL, cn);
-            cmd.Parameters.Add("@Fecha", SqlDbType.DateTime).Value = ruta.FechaRuta;
-            cmd.Parameters.Add("@Depto", SqlDbType.VarChar).Value = ruta.Departamento;
-            cmd.Parameters.Add("@RepartidorId", SqlDbType.Int).Value = ruta.RepartidorId;
-            cmd.Parameters.Add("@Enlace", SqlDbType.VarChar).Value = ruta.EnlaceGoogleMaps;
 
-            cmd.ExecuteNonQuery();
+            
+            cmd.Parameters.AddWithValue("@Fecha", ruta.FechaRuta);
+            cmd.Parameters.AddWithValue("@Depto", ruta.Departamento);
+            cmd.Parameters.AddWithValue("@RepId", ruta.RepartidorId);
+
+            
+            cmd.Parameters.AddWithValue("@Maps", (object)ruta.EnlaceGoogleMaps ?? DBNull.Value);
+
+           
+            return Convert.ToInt32(cmd.ExecuteScalar());
         }
 
         public void Editar(Ruta ruta)
         {
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
-            const string SQL = @"UPDATE Ruta 
+            const string SQL = @"UPDATE Rutas 
                                  SET FechaRuta = @Fecha, 
                                      Departamento = @Depto, 
                                      RepartidorId = @RepartidorId, 
@@ -48,7 +55,7 @@ namespace SistemaEntregas.Datos.MetodosDAL
         {
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
-            const string SQL = "DELETE FROM Ruta WHERE Id = @Id";
+            const string SQL = "DELETE FROM Rutas WHERE Id = @Id";
 
             using SqlCommand cmd = new(SQL, cn);
             cmd.Parameters.Add("@Id", SqlDbType.Int).Value = id;
@@ -72,13 +79,22 @@ namespace SistemaEntregas.Datos.MetodosDAL
         {
             DataTable dt = new();
             using SqlConnection cn = new(ConexionDb.Cadena);
-            // He añadido un JOIN para que puedas ver el nombre del repartidor en la tabla
-            const string SQL = @"SELECT r.*, (rep.Nombre + ' ' + rep.Apellido) as Repartidor 
-                                 FROM Ruta r
-                                 INNER JOIN Repartidores rep ON r.RepartidorId = rep.Id";
+            cn.Open();
 
-            using SqlDataAdapter adp = new(SQL, cn);
-            adp.Fill(dt);
+            // Unimos Nombre y Apellido con un espacio en medio 
+            // y le ponemos el alias 'NombreCompleto' para que el resto del código funcione
+            const string SQL = @"SELECT 
+                            r.Id, 
+                            r.FechaRuta, 
+                            r.Departamento, 
+                            (rep.Nombre + ' ' + rep.Apellido) AS NombreCompleto, 
+                            r.EnlaceGoogleMaps,
+                            r.RepartidorId
+                         FROM Rutas r 
+                         INNER JOIN Repartidores rep ON r.RepartidorId = rep.Id";
+
+            using SqlDataAdapter da = new(SQL, cn);
+            da.Fill(dt);
             return dt;
         }
 
@@ -87,7 +103,7 @@ namespace SistemaEntregas.Datos.MetodosDAL
             DataTable dt = new();
             using SqlConnection cn = new(ConexionDb.Cadena);
             const string SQL = @"SELECT r.*, (rep.Nombre + ' ' + rep.Apellido) as Repartidor 
-                                 FROM Ruta r
+                                 FROM Rutas r
                                  INNER JOIN Repartidores rep ON r.RepartidorId = rep.Id
                                  WHERE CAST(r.FechaRuta AS DATE) = CAST(GETDATE() AS DATE)";
 

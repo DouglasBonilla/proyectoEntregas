@@ -7,7 +7,7 @@ namespace SistemaEntregas.Datos.Interfaces
     {
         void Guardar(Repartidor repartidor);
         void Editar(Repartidor repartidor);
-        void Eliminar(int id);
+        bool Eliminar(int id);
         DataTable Listar();
         DataTable ListarDisponibles(); 
         Repartidor? ObtenerPorId(int id);

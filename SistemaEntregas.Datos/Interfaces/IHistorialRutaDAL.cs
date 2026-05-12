@@ -6,8 +6,8 @@ namespace SistemaEntregas.Datos.Interfaces
 {
     public interface IHistorialRutaDAL
     {
-        bool GuardarHistorial(HIstorialRutas historial);
-        DataTable ListarHistorial();
+        void GuardarHistorial(HIstorialRutas historial);
+        DataTable ListarHistorial(int historialRu);
     }
 }
 

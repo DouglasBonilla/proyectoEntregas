@@ -33,7 +33,7 @@ namespace SistemaEntregas.Datos.MetodosDAL
             cmd.ExecuteNonQuery();
         }
 
-        public void Eliminar(int id)
+        public bool Eliminar(int id) // Cambia void por bool
         {
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
@@ -41,7 +41,12 @@ namespace SistemaEntregas.Datos.MetodosDAL
 
             using SqlCommand cmd = new(SQL, cn);
             cmd.Parameters.Add("@Id", SqlDbType.Int).Value = id;
-            cmd.ExecuteNonQuery();
+
+            // ExecuteNonQuery devuelve el número de filas afectadas
+            int filasAfectadas = cmd.ExecuteNonQuery();
+
+            // Si filasAfectadas es mayor a 0, significa que se borró algo
+            return filasAfectadas > 0;
         }
 
         public DataTable Listar()

@@ -1,0 +1,16 @@
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\obj\Debug\net10.0\SistemaEntregas.Datos.csproj.AssemblyReference.cache
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\obj\Debug\net10.0\SistemaEntregas.Datos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\obj\Debug\net10.0\SistemaEntregas.Datos.AssemblyInfoInputs.cache
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\obj\Debug\net10.0\SistemaEntregas.Datos.AssemblyInfo.cs
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\obj\Debug\net10.0\SistemaEntregas.Datos.csproj.CoreCompileInputs.cache
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\obj\Debug\net10.0\SistemaEntregas.Datos.sourcelink.json
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\bin\Debug\net10.0\SistemaEntregas.Datos.deps.json
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\bin\Debug\net10.0\SistemaEntregas.Datos.dll
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\bin\Debug\net10.0\SistemaEntregas.Datos.pdb
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\bin\Debug\net10.0\SistemaEntregas.Entidades.dll
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\bin\Debug\net10.0\SistemaEntregas.Entidades.pdb
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\obj\Debug\net10.0\SistemaE.3AC2FEAF.Up2Date
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\obj\Debug\net10.0\SistemaEntregas.Datos.dll
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\obj\Debug\net10.0\refint\SistemaEntregas.Datos.dll
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\obj\Debug\net10.0\SistemaEntregas.Datos.pdb
+C:\Users\Escobar\source\repos\SistemaEntregas\SistemaEntregas.Datos\obj\Debug\net10.0\ref\SistemaEntregas.Datos.dll
