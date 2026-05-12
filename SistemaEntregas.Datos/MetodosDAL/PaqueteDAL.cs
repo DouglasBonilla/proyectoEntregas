@@ -91,7 +91,7 @@ namespace SistemaEntregas.Datos.MetodosDAL
         {
             DataTable dt = new();
             using SqlConnection cn = new(ConexionDb.Cadena);
-            // He añadido un JOIN para que en la lista se vea el nombre del cliente en lugar de solo el ID
+          
             const string SQL = @"SELECT p.*, (c.Nombre + ' ' + c.Apellido) as Cliente 
                                  FROM Paquetes p 
                                  INNER JOIN Clientes c ON p.ClienteId = c.Id";

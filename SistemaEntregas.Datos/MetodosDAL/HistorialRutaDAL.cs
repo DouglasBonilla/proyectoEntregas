@@ -42,8 +42,6 @@ namespace SistemaEntregas.Datos.MetodosDAL
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
 
-            // Unimos Nombre y Apellido con el alias 'NombreCompleto' 
-            // para que coincida con lo que espera tu DataGridView
             const string SQL = @"SELECT 
                             h.Id, 
                             h.RutaId, 

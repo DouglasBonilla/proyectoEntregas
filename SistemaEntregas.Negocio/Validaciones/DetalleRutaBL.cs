@@ -22,7 +22,7 @@ namespace SistemaEntregas.Negocio.Validaciones
 
         public void Guardar(DetalleRuta detalle)
         {
-            // 1. Validaciones básicas de IDs
+           
             if (detalle.RutaId <= 0)
                 throw new BussinesException("Debe especificar una ruta válida.");
 
@@ -32,8 +32,7 @@ namespace SistemaEntregas.Negocio.Validaciones
             if (detalle.OrdenEntrega <= 0)
                 throw new BussinesException("El orden de entrega debe ser un número mayor a cero.");
 
-            // 2. Validación de duplicados en la misma ruta
-            // Consultamos los detalles actuales de esa ruta
+       
             DataTable dtActual = _detalleRutaDAL.ListarPorRuta(detalle.RutaId);
 
             foreach (DataRow row in dtActual.Rows)
@@ -49,7 +48,7 @@ namespace SistemaEntregas.Negocio.Validaciones
                 }
             }
 
-            // 3. Si pasa las validaciones, procedemos a guardar
+         
             _detalleRutaDAL.Guardar(detalle);
         }
 

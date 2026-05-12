@@ -63,7 +63,7 @@ namespace SistemaEntregas.WinForms.UsuarioView
         {
             try
             {
-                // 1. Llenamos el objeto usuario con los datos de los controles
+                
                 bool esNuevo = (_usuario.Id == 0);
                 bool actualizarPass = !string.IsNullOrWhiteSpace(txtClave.Text);
 
@@ -76,7 +76,7 @@ namespace SistemaEntregas.WinForms.UsuarioView
                     _usuario.Clave = txtClave.Text;
                 }
 
-                // 2. Llamamos a la lógica de negocio
+              
                 if (esNuevo)
                 {
                     _usuarioBL.Guardar(_usuario);
@@ -86,11 +86,11 @@ namespace SistemaEntregas.WinForms.UsuarioView
                     _usuarioBL.Editar(_usuario, actualizarPass);
                 }
 
-                // 3. LA ALERTA Y EL CIERRE (Esto es lo que te faltaba)
+              
                 MessageBox.Show("Usuario guardado correctamente", "Éxito",
                                 MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                // 4. Indicamos que la operación fue exitosa y cerramos
+               
                 this.DialogResult = DialogResult.OK;
                 this.Close();
             }

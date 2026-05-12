@@ -36,7 +36,7 @@ namespace SistemaEntregas.Negocio.Validaciones
             if (id <= 0)
                 throw new BussinesException("El ID del cliente no es válido.");
 
-            // Aquí capturamos el resultado del DAL
+          
             bool exito = _clienteDAL.Eliminar(id);
 
             if (!exito)
@@ -55,7 +55,7 @@ namespace SistemaEntregas.Negocio.Validaciones
             return _clienteDAL.ObtenerPorId(id);
         }
 
-        // Método privado para centralizar las reglas de validación
+       
         private void ValidarCliente(Cliente cliente)
         {
             if (string.IsNullOrWhiteSpace(cliente.Nombre))
@@ -67,14 +67,14 @@ namespace SistemaEntregas.Negocio.Validaciones
             if (string.IsNullOrWhiteSpace(cliente.Telefono))
                 throw new BussinesException("El teléfono es obligatorio.");
 
-            // Validación opcional de correo electrónico
+        
             if (!string.IsNullOrWhiteSpace(cliente.Correo))
             {
                 if (!Regex.IsMatch(cliente.Correo, @"^[^@\s]+@[^@\s]+\.[^@\s]+$"))
                     throw new BussinesException("El formato del correo electrónico no es válido.");
             }
 
-            // Limpieza de espacios en blanco
+          
             cliente.Nombre = cliente.Nombre.Trim();
             cliente.Apellido = cliente.Apellido.Trim();
             cliente.Telefono = cliente.Telefono.Trim();

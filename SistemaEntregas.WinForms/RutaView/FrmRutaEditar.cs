@@ -9,7 +9,7 @@ namespace SistemaEntregas.WinForms.RutaView
 {
     public partial class FrmRutaEditar : Form
     {
-        // Inyección de dependencias en los constructores de la BL
+        
         private readonly RutaBL _rutaBL = new RutaBL(new RutaDAL());
         private readonly PaqueteBL _paqueteBL = new PaqueteBL(new PaqueteDAL());
         private readonly RepartidorBL _repartidorBL = new RepartidorBL(new RepartidorDAL());
@@ -47,14 +47,14 @@ namespace SistemaEntregas.WinForms.RutaView
         }
         private void CargarRepartidores()
         {
-            // Supongamos que tienes una instancia de RepartidorBL
+            
             RepartidorBL repartidorBL = new RepartidorBL(new RepartidorDAL());
 
             var dt = repartidorBL.ListarDisponibles();
 
-            // Configuración del ComboBox
-            cmbRepartidor.DisplayMember = "NombreCompleto"; // Lo que el usuario ve
-            cmbRepartidor.ValueMember = "Id";               // Lo que se guarda en la DB
+           
+            cmbRepartidor.DisplayMember = "NombreCompleto"; 
+            cmbRepartidor.ValueMember = "Id";              
             cmbRepartidor.DataSource = dt;
         }
 
@@ -71,7 +71,7 @@ namespace SistemaEntregas.WinForms.RutaView
                                 "Ahuachapán", "La Paz", "Usulután", "Cuscatlán", "Chalatenango",
                                 "Cabañas", "San Vicente", "Morazán", "La Unión" };
             cmbDepartamento.DataSource = deptos;
-            cmbDepartamento.SelectedIndex = -1; // Para que empiece vacío
+            cmbDepartamento.SelectedIndex = -1; 
         }
 
         private void MapearDatosAPantalla()
@@ -85,14 +85,14 @@ namespace SistemaEntregas.WinForms.RutaView
             dgvPaquetesDisponibles.DataSource = _detalleBL.ListarPorRuta(_ruta.Id);
         }
 
-        // EVENTO CLAVE: Filtra paquetes disponibles al cambiar departamento
+        //Filtra paquetes disponibles al cambiar departamento
         private void cmbDepartamento_SelectedIndexChanged(object sender, EventArgs e)
         {
-            // Solo filtramos si es una ruta NUEVA (en edición ya tiene sus paquetes)
+          
             if (_ruta.Id == 0 && cmbDepartamento.SelectedItem != null)
             {
                 string depto = cmbDepartamento.SelectedItem.ToString();
-                // Importante: Este método debe existir en tu PaqueteBL
+             
                 dgvPaquetesDisponibles.DataSource = _paqueteBL.ListarPendientesPorDepartamento(depto);
             }
         }
@@ -101,12 +101,12 @@ namespace SistemaEntregas.WinForms.RutaView
         {
             try
             {
-                // 1. Validaciones
+              
                 if (cmbRepartidor.SelectedValue == null) throw new Exception("Seleccione un repartidor.");
                 if (cmbDepartamento.SelectedItem == null) throw new Exception("Seleccione un departamento.");
                 if (dgvPaquetesDisponibles.Rows.Count == 0) throw new Exception("No hay paquetes en la lista para esta ruta.");
 
-                // 2. Llenar objeto Ruta
+               
                 _ruta.FechaRuta = dtpFecha.Value;
                 _ruta.RepartidorId = (int)cmbRepartidor.SelectedValue;
                 _ruta.Departamento = cmbDepartamento.SelectedItem.ToString();
@@ -114,20 +114,19 @@ namespace SistemaEntregas.WinForms.RutaView
 
                 int idRutaActual;
 
-                // 3. Guardar Cabecera
+               
                 if (_ruta.Id == 0)
                 {
-                    idRutaActual = _rutaBL.Guardar(_ruta); // Retorna el SCOPE_IDENTITY
+                    idRutaActual = _rutaBL.Guardar(_ruta); 
                 }
                 else
                 {
                     _rutaBL.Editar(_ruta);
                     idRutaActual = _ruta.Id;
-                    // Opcional: Si es edición, podrías querer limpiar detalles anteriores 
-                    // o manejar lógica de agregar/quitar. Por ahora lo dejamos simple.
+                   
                 }
 
-                // 4. Guardar Detalles (solo si es ruta nueva para este ejemplo)
+               
                 if (_ruta.Id == 0)
                 {
                     int orden = 1;
@@ -137,7 +136,7 @@ namespace SistemaEntregas.WinForms.RutaView
                         {
                             int pId = Convert.ToInt32(fila.Cells["Id"].Value);
 
-                            // Insertar en DetalleRuta
+                           
                             DetalleRuta det = new DetalleRuta
                             {
                                 RutaId = idRutaActual,

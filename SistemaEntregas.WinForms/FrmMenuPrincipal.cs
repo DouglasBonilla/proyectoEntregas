@@ -4,10 +4,9 @@ using SistemaEntregas.WinForms.HistorialRutaView;
 using SistemaEntregas.WinForms.PaqueteView;
 using SistemaEntregas.WinForms.RepartidorView;
 using SistemaEntregas.WinForms.Rol;
-using SistemaEntregas.WinForms.Rol;
 using SistemaEntregas.WinForms.RutaView;
 
-// Importamos los Namespaces donde están tus carpetas de Vistas
+
 using SistemaEntregas.WinForms.UsuarioView;
 using System;
 using System.Windows.Forms;
@@ -22,8 +21,9 @@ namespace SistemaEntregas.WinForms
         {
             InitializeComponent();
             _usuarioSesion = usuario;
+            ConfigurarPermisos();
 
-            // Mostramos info en la barra de estado si tienes un Label llamado lblEstado
+
             lblEstado.Text = $"Conectado como: {_usuarioSesion.NombreCompleto} ({_usuarioSesion.NombreRol})";
         }
 
@@ -34,6 +34,7 @@ namespace SistemaEntregas.WinForms
             {
                 btnUsuarios.Enabled = false;
                 btnRoles.Enabled = false;
+                btnRepartidores.Enabled = false;
             }
         }
 

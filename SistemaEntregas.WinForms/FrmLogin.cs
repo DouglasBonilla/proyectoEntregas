@@ -14,7 +14,7 @@ namespace SistemaEntregas.WinForms
         public FrmLogin()
         {
             InitializeComponent();
-            // Inicializamos la lógica de negocio
+            
             _usuarioBL = new UsuarioBL(new UsuarioDAL());
         }
 
@@ -27,27 +27,27 @@ namespace SistemaEntregas.WinForms
                 string user = txtUsuario.Text.Trim();
                 string pass = txtClave.Text.Trim();
 
-                // 1. Validar que no estén vacíos
+               
                 if (string.IsNullOrEmpty(user) || string.IsNullOrEmpty(pass))
                 {
                     MessageBox.Show("Debe ingresar usuario y contraseña.", "Atención", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     return;
                 }
 
-                // 2. Intentar el Login (Recordemos que tu BL ya usa GenerarHash internamente)
+               
                 Usuario? usuarioLogueado = _usuarioBL.Login(user, pass);
 
                 if (usuarioLogueado != null)
                 {
-                    // ¡Éxito!
+                   
                     MessageBox.Show($"Bienvenido al sistema, {usuarioLogueado.NombreCompleto}", "Acceso Concedido", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                    // 3. Abrir el Menú Principal y pasarle el usuario
+                   
                     this.Hide();
                     FrmMenuPrincipal menu = new FrmMenuPrincipal(usuarioLogueado);
                     menu.ShowDialog();
 
-                    this.Close(); // Cerramos el login al salir del menú
+                    this.Close(); 
                 }
                 else
                 {

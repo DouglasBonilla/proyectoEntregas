@@ -3,96 +3,196 @@
   "WorkspaceRootPath": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\sistemaentregas.winforms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\usuarioview\\frmusuarioeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\usuarioview\\frmusuarioeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\rutaview\\frmrutaeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\rutaview\\frmrutaeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\rol\\frmroleditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\rol\\frmroleditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\repartidorview\\frmreparditoreditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\repartidorview\\frmreparditoreditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\paqueteview\\frmpaqueteeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\paqueteview\\frmpaqueteeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\clienteview\\frmclienteeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\clienteview\\frmclienteeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\clienteview\\frmclientelista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\clienteview\\frmclientelista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\historialrutaview\\frmhistoriallista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\historialrutaview\\frmhistoriallista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\paqueteview\\frmpaquetelista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\paqueteview\\frmpaquetelista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\repartidorview\\frmrepartidorlista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\repartidorview\\frmrepartidorlista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\rol\\frmrollista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\rol\\frmrollista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\rutaview\\frmrutalistar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\rutaview\\frmrutalistar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\usuarioview\\frmusuariolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\usuarioview\\frmusuariolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\clienteview\\frmclientelista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\clienteview\\frmclientelista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\historialrutaview\\frmhistoriallista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\historialrutaview\\frmhistoriallista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\paqueteview\\frmpaquetelista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\paqueteview\\frmpaquetelista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\repartidorview\\frmrepartidorlista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\repartidorview\\frmrepartidorlista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\rol\\frmrollista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\rol\\frmrollista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\usuarioview\\frmusuariolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\usuarioview\\frmusuariolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\rutaview\\frmrutalistar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\rutaview\\frmrutalistar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\validaciones\\usuariobl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\validaciones\\usuariobl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\validaciones\\rutabl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\validaciones\\rutabl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\validaciones\\rolbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\validaciones\\rolbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\validaciones\\repartidorbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\validaciones\\repartidorbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\validaciones\\paquetebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\validaciones\\paquetebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\validaciones\\historialrutabl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\validaciones\\historialrutabl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\validaciones\\detallerutabl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\validaciones\\detallerutabl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\validaciones\\clientebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\validaciones\\clientebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\interfacesbl\\iusuariobl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\interfacesbl\\iusuariobl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\interfacesbl\\irutabl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\interfacesbl\\irutabl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\interfacesbl\\irolbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\interfacesbl\\irolbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\interfacesbl\\irepartidorbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\interfacesbl\\irepartidorbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\interfacesbl\\ipaquetebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\interfacesbl\\ipaquetebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\interfacesbl\\ihistorialrutabl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\interfacesbl\\ihistorialrutabl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\interfacesbl\\idetallerutabl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\interfacesbl\\idetallerutabl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.negocio\\interfacesbl\\iclientebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69FA3B21-7B7E-40FC-ABC8-D30F7C48FB4F}|SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj|solutionrelative:sistemaentregas.negocio\\interfacesbl\\iclientebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\interfaces\\iusuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\interfaces\\iusuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\interfaces\\irutadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\interfaces\\irutadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\interfaces\\iroldal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\interfaces\\iroldal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\interfaces\\irepartidordal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\interfaces\\irepartidordal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\interfaces\\ipaquetedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\interfaces\\ipaquetedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\interfaces\\ihistorialrutadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\interfaces\\ihistorialrutadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\interfaces\\idetallerutadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\interfaces\\idetallerutadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\interfaces\\iclientedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\interfaces\\iclientedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\metodosdal\\usuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\metodosdal\\usuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\metodosdal\\rutadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\metodosdal\\rutadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\metodosdal\\roldal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\metodosdal\\roldal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\metodosdal\\repartidordal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\metodosdal\\repartidordal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\metodosdal\\paquetedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\metodosdal\\paquetedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\metodosdal\\historialrutadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\metodosdal\\historialrutadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\metodosdal\\clientedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\metodosdal\\clientedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.datos\\metodosdal\\detallerutadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A325546E-F8C6-CC40-FD18-B8DF4A83FA4C}|SistemaEntregas.Datos\\SistemaEntregas.Datos.csproj|solutionrelative:sistemaentregas.datos\\metodosdal\\detallerutadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\usuarioview\\frmusuarioeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\usuarioview\\frmusuarioeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\rutaview\\frmrutalistar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\rutaview\\frmrutalistar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\rutaview\\frmrutaeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\rutaview\\frmrutaeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\rol\\frmrollista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\rol\\frmrollista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\rol\\frmroleditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\rol\\frmroleditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\repartidorview\\frmrepartidorlista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\repartidorview\\frmrepartidorlista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\repartidorview\\frmreparditoreditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\repartidorview\\frmreparditoreditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\paqueteview\\frmpaquetelista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\paqueteview\\frmpaquetelista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\paqueteview\\frmpaqueteeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\paqueteview\\frmpaqueteeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\historialrutaview\\frmhistoriallista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\historialrutaview\\frmhistoriallista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\clienteview\\frmclientelista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\clienteview\\frmclientelista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|c:\\users\\escobar\\source\\repos\\sistemaentregas\\sistemaentregas.winforms\\clienteview\\frmclienteeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56818049-FF62-DA11-9CA5-FAF3D2AE5B33}|SistemaEntregas.WinForms\\SistemaEntregas.WinForms.csproj|solutionrelative:sistemaentregas.winforms\\clienteview\\frmclienteeditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -102,7 +202,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 337,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -114,287 +214,579 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "FrmRutaEditar.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RutaView\\FrmRutaEditar.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\RutaView\\FrmRutaEditar.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RutaView\\FrmRutaEditar.cs [Dise\u00F1o]",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\RutaView\\FrmRutaEditar.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T18:42:50.362Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "FrmUsuarioEditar.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioEditar.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioEditar.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioEditar.cs [Dise\u00F1o]",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioEditar.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T18:23:38.421Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "FrmLogin.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\FrmLogin.cs",
               "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\FrmLogin.cs",
               "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\FrmLogin.cs [Dise\u00F1o]",
               "RelativeToolTip": "SistemaEntregas.WinForms\\FrmLogin.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T18:13:48.243Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FrmMenuPrincipal.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\FrmMenuPrincipal.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\FrmMenuPrincipal.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\FrmMenuPrincipal.cs [Dise\u00F1o]",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\FrmMenuPrincipal.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T18:18:13.005Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "FrmRolEditar.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\Rol\\FrmRolEditar.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\Rol\\FrmRolEditar.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\Rol\\FrmRolEditar.cs [Dise\u00F1o]",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\Rol\\FrmRolEditar.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T18:55:58.494Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "FrmReparditorEditar.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RepartidorView\\FrmReparditorEditar.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\RepartidorView\\FrmReparditorEditar.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RepartidorView\\FrmReparditorEditar.cs [Dise\u00F1o]",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\RepartidorView\\FrmReparditorEditar.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T19:07:36.365Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "FrmPaqueteEditar.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteEditar.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteEditar.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteEditar.cs [Dise\u00F1o]",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteEditar.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T19:21:02.371Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2026-05-12T20:17:01.064Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "FrmClienteEditar.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\ClienteView\\FrmClienteEditar.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\ClienteView\\FrmClienteEditar.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\ClienteView\\FrmClienteEditar.cs [Dise\u00F1o]",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\ClienteView\\FrmClienteEditar.cs [Dise\u00F1o]",
+              "Title": "RepartidorBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\RepartidorBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\Validaciones\\RepartidorBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\RepartidorBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\Validaciones\\RepartidorBL.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAwFYAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T19:32:26.718Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2026-05-12T20:13:56.668Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "FrmClienteLista.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\ClienteView\\FrmClienteLista.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\ClienteView\\FrmClienteLista.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\ClienteView\\FrmClienteLista.cs [Dise\u00F1o]",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\ClienteView\\FrmClienteLista.cs [Dise\u00F1o]",
+              "Title": "PaqueteBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\PaqueteBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\Validaciones\\PaqueteBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\PaqueteBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\Validaciones\\PaqueteBL.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAAwGEAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T19:36:16.6Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2026-05-12T20:13:30.982Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "FrmHistorialLista.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\HistorialRutaView\\FrmHistorialLista.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\HistorialRutaView\\FrmHistorialLista.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\HistorialRutaView\\FrmHistorialLista.cs [Dise\u00F1o]",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\HistorialRutaView\\FrmHistorialLista.cs [Dise\u00F1o]",
+              "Title": "HistorialRutaBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\HistorialRutaBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\Validaciones\\HistorialRutaBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\HistorialRutaBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\Validaciones\\HistorialRutaBL.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAwAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T19:26:17.975Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2026-05-12T20:13:25.426Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "FrmPaqueteLista.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteLista.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteLista.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteLista.cs [Dise\u00F1o]",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteLista.cs [Dise\u00F1o]",
+              "DocumentIndex": 1,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\FrmLogin.cs",
+              "RelativeToolTip": "SistemaEntregas.WinForms\\FrmLogin.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwDEAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T19:24:22.283Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2026-05-12T20:07:59.305Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "FrmRepartidorLista.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RepartidorView\\FrmRepartidorLista.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\RepartidorView\\FrmRepartidorLista.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RepartidorView\\FrmRepartidorLista.cs [Dise\u00F1o]",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\RepartidorView\\FrmRepartidorLista.cs [Dise\u00F1o]",
+              "DocumentIndex": 0,
+              "Title": "FrmMenuPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\FrmMenuPrincipal.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\FrmMenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\FrmMenuPrincipal.cs",
+              "RelativeToolTip": "SistemaEntregas.WinForms\\FrmMenuPrincipal.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowCQAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T19:10:43.559Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "FrmRolLista.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\Rol\\FrmRolLista.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\Rol\\FrmRolLista.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\Rol\\FrmRolLista.cs [Dise\u00F1o]",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\Rol\\FrmRolLista.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T18:57:47.506Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "FrmRutaListar.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RutaView\\FrmRutaListar.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\RutaView\\FrmRutaListar.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RutaView\\FrmRutaListar.cs [Dise\u00F1o]",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\RutaView\\FrmRutaListar.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T18:48:09.901Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "FrmUsuarioLista.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioLista.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioLista.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioLista.cs [Dise\u00F1o]",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioLista.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T18:30:08.783Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "FrmClienteLista.cs",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\ClienteView\\FrmClienteLista.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\ClienteView\\FrmClienteLista.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\ClienteView\\FrmClienteLista.cs",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\ClienteView\\FrmClienteLista.cs",
-              "ViewState": "AgIAAF8AAAAAAAAAAAApwGcAAABTAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T19:38:26.141Z",
+              "WhenOpened": "2026-05-12T20:08:19.118Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "FrmHistorialLista.cs",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\HistorialRutaView\\FrmHistorialLista.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\HistorialRutaView\\FrmHistorialLista.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\HistorialRutaView\\FrmHistorialLista.cs",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\HistorialRutaView\\FrmHistorialLista.cs",
-              "ViewState": "AgIAAFkAAAAAAAAAAAASwF8AAABTAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "RolBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\RolBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\Validaciones\\RolBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\RolBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\Validaciones\\RolBL.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T19:27:16.573Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-12T20:14:20.004Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "FrmPaqueteLista.cs",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteLista.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteLista.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteLista.cs",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteLista.cs",
-              "ViewState": "AgIAAD8AAAAAAAAAAAApwEcAAABTAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "RutaBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\RutaBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\Validaciones\\RutaBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\RutaBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\Validaciones\\RutaBL.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwEwAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T19:25:47.112Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-12T20:14:24.215Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "FrmRepartidorLista.cs",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RepartidorView\\FrmRepartidorLista.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\RepartidorView\\FrmRepartidorLista.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RepartidorView\\FrmRepartidorLista.cs",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\RepartidorView\\FrmRepartidorLista.cs",
-              "ViewState": "AgIAAF8AAAAAAAAAAAApwGcAAABPAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "UsuarioBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\UsuarioBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\Validaciones\\UsuarioBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\UsuarioBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\Validaciones\\UsuarioBL.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAQwFsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T19:12:06.102Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-12T20:14:39.114Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "FrmRolLista.cs",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\Rol\\FrmRolLista.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\Rol\\FrmRolLista.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\Rol\\FrmRolLista.cs",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\Rol\\FrmRolLista.cs",
-              "ViewState": "AgIAAGQAAAAAAAAAAAApwGwAAABTAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T19:01:19.42Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "FrmRutaListar.cs",
-              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RutaView\\FrmRutaListar.cs",
-              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\RutaView\\FrmRutaListar.cs",
-              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RutaView\\FrmRutaListar.cs",
-              "RelativeToolTip": "SistemaEntregas.WinForms\\RutaView\\FrmRutaListar.cs",
-              "ViewState": "AgIAAKMAAAAAAAAAAAApwKsAAABTAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T18:51:03.582Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 3,
               "Title": "FrmUsuarioLista.cs",
               "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioLista.cs",
               "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioLista.cs",
               "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioLista.cs",
               "RelativeToolTip": "SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioLista.cs",
-              "ViewState": "AgIAAG8AAAAAAAAAAAApwHcAAABTAAAAAAAAAA==",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAD8AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T18:32:42.063Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-12T20:07:12.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DetalleRutaBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\DetalleRutaBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\Validaciones\\DetalleRutaBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\DetalleRutaBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\Validaciones\\DetalleRutaBL.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:13:14.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClienteBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\ClienteBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\Validaciones\\ClienteBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\Validaciones\\ClienteBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\Validaciones\\ClienteBL.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAmwEwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:13:00.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUsuarioBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IUsuarioBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\InterfacesBL\\IUsuarioBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IUsuarioBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\InterfacesBL\\IUsuarioBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:56.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IRutaBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IRutaBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\InterfacesBL\\IRutaBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IRutaBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\InterfacesBL\\IRutaBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:55.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IRolBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IRolBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\InterfacesBL\\IRolBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IRolBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\InterfacesBL\\IRolBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:54.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IRepartidorBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IRepartidorBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\InterfacesBL\\IRepartidorBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IRepartidorBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\InterfacesBL\\IRepartidorBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:53.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IPaqueteBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IPaqueteBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\InterfacesBL\\IPaqueteBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IPaqueteBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\InterfacesBL\\IPaqueteBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:51.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IHistorialRutaBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IHistorialRutaBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\InterfacesBL\\IHistorialRutaBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IHistorialRutaBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\InterfacesBL\\IHistorialRutaBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:39.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IDetalleRutaBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IDetalleRutaBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\InterfacesBL\\IDetalleRutaBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IDetalleRutaBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\InterfacesBL\\IDetalleRutaBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:38.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IClienteBL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IClienteBL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Negocio\\InterfacesBL\\IClienteBL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\InterfacesBL\\IClienteBL.cs",
+              "RelativeToolTip": "SistemaEntregas.Negocio\\InterfacesBL\\IClienteBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:36.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IUsuarioDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IUsuarioDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\Interfaces\\IUsuarioDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IUsuarioDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\Interfaces\\IUsuarioDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:31.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IRutaDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IRutaDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\Interfaces\\IRutaDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IRutaDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\Interfaces\\IRutaDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:30.213Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 22,
+              "Title": "IRolDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IRolDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\Interfaces\\IRolDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IRolDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\Interfaces\\IRolDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:28.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IRepartidorDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IRepartidorDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\Interfaces\\IRepartidorDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IRepartidorDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\Interfaces\\IRepartidorDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:27.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IPaqueteDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IPaqueteDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\Interfaces\\IPaqueteDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IPaqueteDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\Interfaces\\IPaqueteDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:25.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IHistorialRutaDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IHistorialRutaDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\Interfaces\\IHistorialRutaDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IHistorialRutaDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\Interfaces\\IHistorialRutaDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:24.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IDetalleRutaDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IDetalleRutaDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\Interfaces\\IDetalleRutaDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IDetalleRutaDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\Interfaces\\IDetalleRutaDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:23.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IClienteDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IClienteDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\Interfaces\\IClienteDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\Interfaces\\IClienteDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\Interfaces\\IClienteDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:12:22.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UsuarioDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\UsuarioDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\MetodosDAL\\UsuarioDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\UsuarioDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\MetodosDAL\\UsuarioDAL.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAAAwMQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:11:18.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RutaDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\RutaDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\MetodosDAL\\RutaDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\RutaDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\MetodosDAL\\RutaDAL.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAcwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:11:07.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RolDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\RolDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\MetodosDAL\\RolDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\RolDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\MetodosDAL\\RolDAL.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAmwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:10:49.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RepartidorDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\RepartidorDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\MetodosDAL\\RepartidorDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\RepartidorDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\MetodosDAL\\RepartidorDAL.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAmwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:10:30.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PaqueteDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\PaqueteDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\MetodosDAL\\PaqueteDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\PaqueteDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\MetodosDAL\\PaqueteDAL.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAcwF0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:10:22.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "HistorialRutaDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\HistorialRutaDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\MetodosDAL\\HistorialRutaDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\HistorialRutaDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\MetodosDAL\\HistorialRutaDAL.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:10:12.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DetalleRutaDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\DetalleRutaDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\MetodosDAL\\DetalleRutaDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\DetalleRutaDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\MetodosDAL\\DetalleRutaDAL.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAgwDIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:09:43.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ClienteDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\ClienteDAL.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.Datos\\MetodosDAL\\ClienteDAL.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Datos\\MetodosDAL\\ClienteDAL.cs",
+              "RelativeToolTip": "SistemaEntregas.Datos\\MetodosDAL\\ClienteDAL.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAcwG0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:09:15.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
               "Title": "FrmUsuarioEditar.cs",
               "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioEditar.cs",
               "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioEditar.cs",
               "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioEditar.cs",
               "RelativeToolTip": "SistemaEntregas.WinForms\\UsuarioView\\FrmUsuarioEditar.cs",
-              "ViewState": "AgIAAGEAAAAAAAAAAAApwGcAAABTAAAAAAAAAA==",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAcwFwAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T18:24:01.293Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-12T20:06:54.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FrmRutaListar.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RutaView\\FrmRutaListar.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\RutaView\\FrmRutaListar.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RutaView\\FrmRutaListar.cs",
+              "RelativeToolTip": "SistemaEntregas.WinForms\\RutaView\\FrmRutaListar.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAmwIwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:06:23.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FrmRutaEditar.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RutaView\\FrmRutaEditar.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\RutaView\\FrmRutaEditar.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RutaView\\FrmRutaEditar.cs",
+              "RelativeToolTip": "SistemaEntregas.WinForms\\RutaView\\FrmRutaEditar.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAwIoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:04:51.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FrmRolLista.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\Rol\\FrmRolLista.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\Rol\\FrmRolLista.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\Rol\\FrmRolLista.cs",
+              "RelativeToolTip": "SistemaEntregas.WinForms\\Rol\\FrmRolLista.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAcwEQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:04:13.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FrmRolEditar.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\Rol\\FrmRolEditar.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\Rol\\FrmRolEditar.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\Rol\\FrmRolEditar.cs",
+              "RelativeToolTip": "SistemaEntregas.WinForms\\Rol\\FrmRolEditar.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwB0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:03:58.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "FrmRepartidorLista.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RepartidorView\\FrmRepartidorLista.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\RepartidorView\\FrmRepartidorLista.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RepartidorView\\FrmRepartidorLista.cs",
+              "RelativeToolTip": "SistemaEntregas.WinForms\\RepartidorView\\FrmRepartidorLista.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAIwCAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:03:11.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FrmReparditorEditar.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RepartidorView\\FrmReparditorEditar.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\RepartidorView\\FrmReparditorEditar.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\RepartidorView\\FrmReparditorEditar.cs",
+              "RelativeToolTip": "SistemaEntregas.WinForms\\RepartidorView\\FrmReparditorEditar.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:03:05.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "FrmPaqueteLista.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteLista.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteLista.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteLista.cs",
+              "RelativeToolTip": "SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteLista.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:02:51.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "FrmPaqueteEditar.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteEditar.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteEditar.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteEditar.cs",
+              "RelativeToolTip": "SistemaEntregas.WinForms\\PaqueteView\\FrmPaqueteEditar.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAAwFIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:02:04.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FrmHistorialLista.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\HistorialRutaView\\FrmHistorialLista.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\HistorialRutaView\\FrmHistorialLista.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\HistorialRutaView\\FrmHistorialLista.cs",
+              "RelativeToolTip": "SistemaEntregas.WinForms\\HistorialRutaView\\FrmHistorialLista.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T20:01:30.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "FrmClienteLista.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\ClienteView\\FrmClienteLista.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\ClienteView\\FrmClienteLista.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\ClienteView\\FrmClienteLista.cs",
+              "RelativeToolTip": "SistemaEntregas.WinForms\\ClienteView\\FrmClienteLista.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAIwDwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T19:59:17.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "FrmClienteEditar.cs",
+              "DocumentMoniker": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\ClienteView\\FrmClienteEditar.cs",
+              "RelativeDocumentMoniker": "SistemaEntregas.WinForms\\ClienteView\\FrmClienteEditar.cs",
+              "ToolTip": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.WinForms\\ClienteView\\FrmClienteEditar.cs",
+              "RelativeToolTip": "SistemaEntregas.WinForms\\ClienteView\\FrmClienteEditar.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T19:59:03.24Z"
             }
           ]
         }

@@ -3,12 +3,12 @@ using System.Windows.Forms;
 using SistemaEntregas.Negocio.InterfacesBL;
 using SistemaEntregas.Entidades;
 
-namespace SistemaEntregas.WinForms.ClienteView // <--- USA ESTE EXACTAMENTE
+namespace SistemaEntregas.WinForms.ClienteView 
 {
     public partial class FrmClienteEditar : Form
     {
         private readonly IClienteBL _clienteBL;
-        // Usamos el nombre completo para evitar el error CS0118 (Confusión con la carpeta)
+        
         private SistemaEntregas.Entidades.Cliente _cliente;
 
         public FrmClienteEditar(IClienteBL clienteBL)

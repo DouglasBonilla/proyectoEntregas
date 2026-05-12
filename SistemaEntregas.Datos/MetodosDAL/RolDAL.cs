@@ -33,7 +33,7 @@ namespace SistemaEntregas.Datos.MetodosDAL
             cmd.ExecuteNonQuery();
         }
 
-        public bool Eliminar(int id) // Cambia void por bool
+        public bool Eliminar(int id) 
         {
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
@@ -42,10 +42,8 @@ namespace SistemaEntregas.Datos.MetodosDAL
             using SqlCommand cmd = new(SQL, cn);
             cmd.Parameters.Add("@Id", SqlDbType.Int).Value = id;
 
-            // ExecuteNonQuery devuelve el número de filas afectadas
+          
             int filasAfectadas = cmd.ExecuteNonQuery();
-
-            // Si filasAfectadas es mayor a 0, significa que se borró algo
             return filasAfectadas > 0;
         }
 
@@ -87,8 +85,6 @@ namespace SistemaEntregas.Datos.MetodosDAL
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
 
-            // Esta lógica permite validar si un nombre existe, 
-            // pero ignora el ID actual si estamos editando.
             string sql = "SELECT COUNT(*) FROM Roles WHERE NombreRol = @Nombre";
             if (excluirId.HasValue)
             {

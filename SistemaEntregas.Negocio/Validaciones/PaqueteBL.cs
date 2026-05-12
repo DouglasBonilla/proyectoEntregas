@@ -19,11 +19,10 @@ namespace SistemaEntregas.Negocio.Validaciones
         {
             ValidarPaquete(paquete);
 
-            // Regla de negocio: El código de paquete debe ser único
+         
             if (_paqueteDAL.ExisteCodigo(paquete.Codigo))
                 throw new BussinesException($"El código de paquete '{paquete.Codigo}' ya existe en el sistema.");
 
-            // Estado inicial por defecto si viene vacío
             if (string.IsNullOrWhiteSpace(paquete.Estado))
                 paquete.Estado = "Pendiente";
 
@@ -37,7 +36,7 @@ namespace SistemaEntregas.Negocio.Validaciones
 
             ValidarPaquete(paquete);
 
-            // Validar que el código no lo tenga OTRO paquete diferente al que estamos editando
+          
             var paqueteExistente = _paqueteDAL.ObtenerPorId(paquete.Id);
             if (paqueteExistente != null && paqueteExistente.Codigo != paquete.Codigo)
             {
@@ -92,11 +91,11 @@ namespace SistemaEntregas.Negocio.Validaciones
             if (string.IsNullOrWhiteSpace(paquete.Departamento))
                 throw new BussinesException("El departamento de destino es obligatorio.");
 
-            // Validación de Coordenadas (Básica)
+           
             if (paquete.Latitud == 0 || paquete.Longitud == 0)
                 throw new BussinesException("Las coordenadas (Latitud/Longitud) son necesarias para la ruta.");
 
-            // Limpieza
+            
             paquete.Codigo = paquete.Codigo.Trim().ToUpper();
             paquete.Descripcion = paquete.Descripcion.Trim();
             paquete.Departamento = paquete.Departamento.Trim();

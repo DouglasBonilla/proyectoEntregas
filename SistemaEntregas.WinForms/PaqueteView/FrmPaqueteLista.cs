@@ -64,7 +64,7 @@ namespace SistemaEntregas.WinForms.PaqueteView
                     MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
                 {
                     _paqueteBL.Eliminar(id);
-                    RefrescarGrilla(); // Tu método que vuelve a cargar la lista
+                    RefrescarGrilla(); 
                 }
             }
         }

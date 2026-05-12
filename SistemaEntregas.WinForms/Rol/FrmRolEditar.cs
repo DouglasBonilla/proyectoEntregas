@@ -7,7 +7,7 @@ namespace SistemaEntregas.WinForms.Rol
     public partial class FrmRolEditar : Form
     {
         private readonly IRolBL _rolBL;
-        // Especificamos el nombre completo de la clase para evitar el error CS0118
+      
         private SistemaEntregas.Entidades.Rol _rol;
 
         // Constructor para NUEVO
@@ -27,7 +27,7 @@ namespace SistemaEntregas.WinForms.Rol
             _rol = rolExistente;
             this.Text = "Editar Rol";
 
-            // Cargar el nombre en el TextBox
+           
             txtNombreRol.Text = _rol.NombreRol;
         }
 

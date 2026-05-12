@@ -35,17 +35,16 @@ namespace SistemaEntregas.Datos.MetodosDAL
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
 
-            // Asegúrate de que el nombre de la tabla sea correcto (ej: Clientes)
+            
             const string SQL = "DELETE FROM Clientes WHERE Id = @Id";
 
             using SqlCommand cmd = new(SQL, cn);
             cmd.Parameters.Add("@Id", SqlDbType.Int).Value = id;
 
-            // ExecuteNonQuery devuelve la cantidad de filas afectadas en SQL
+          
             int filasAfectadas = cmd.ExecuteNonQuery();
 
-            // Si filasAfectadas es 1 (o más), devuelve true (éxito)
-            // Si es 0 (no encontró el ID), devuelve false
+            
             return filasAfectadas > 0;
         }
 
@@ -72,7 +71,6 @@ namespace SistemaEntregas.Datos.MetodosDAL
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
 
-            // Creamos la columna 'NombreCompleto' uniendo Nombre y Apellido
             const string SQL = "SELECT Id, (Nombre + ' ' + Apellido) AS NombreCompleto FROM Clientes";
 
             using SqlDataAdapter da = new SqlDataAdapter(SQL, cn);
@@ -110,7 +108,6 @@ namespace SistemaEntregas.Datos.MetodosDAL
         {
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
-            // Cambia 'Paquetes' por el nombre real de tu tabla si es distinto
             const string SQL = "SELECT COUNT(*) FROM Paquetes WHERE ClienteId = @Id";
 
             using SqlCommand cmd = new(SQL, cn);

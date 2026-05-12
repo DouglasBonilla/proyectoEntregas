@@ -13,7 +13,7 @@ namespace SistemaEntregas.WinForms.ClienteView
         public FrmClienteLista()
         {
             InitializeComponent();
-            // Inicializamos la lógica de negocio con su respectivo DAL
+            
             _clienteBL = new ClienteBL(new ClienteDAL());
             CargarGrilla();
         }
@@ -22,14 +22,14 @@ namespace SistemaEntregas.WinForms.ClienteView
         {
             try
             {
-                // Obtenemos la lista desde la capa de negocio
+               
                 dgvClientes.DataSource = _clienteBL.Listar();
 
-                // Ocultamos la columna Id para que no estorbe al usuario
+              
                 if (dgvClientes.Columns["Id"] != null)
                     dgvClientes.Columns["Id"].Visible = false;
 
-                // Ajustamos las columnas para que llenen el espacio
+           
                 dgvClientes.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             }
             catch (Exception ex)
@@ -44,22 +44,21 @@ namespace SistemaEntregas.WinForms.ClienteView
             {
                 if (frm.ShowDialog() == DialogResult.OK)
                 {
-                    CargarGrilla(); // Refrescamos la lista si se guardó con éxito
+                    CargarGrilla(); 
                 }
             }
         }
 
         private void btnEditar_Click(object sender, EventArgs e)
         {
-            // Verificamos que haya una fila seleccionada
+            
             if (dgvClientes.CurrentRow == null)
             {
                 MessageBox.Show("Por favor, seleccione un cliente de la lista.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            // Obtenemos el objeto completo de la fila seleccionada
-            // Nota: El DataGridView mapea las propiedades de la entidad Cliente
+           
             int id = Convert.ToInt32(dgvClientes.CurrentRow.Cells["Id"].Value);
             var clienteSeleccionado = _clienteBL.ObtenerPorId(id);
 

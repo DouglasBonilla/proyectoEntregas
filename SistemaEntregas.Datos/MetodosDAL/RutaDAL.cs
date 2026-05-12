@@ -81,8 +81,6 @@ namespace SistemaEntregas.Datos.MetodosDAL
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
 
-            // Unimos Nombre y Apellido con un espacio en medio 
-            // y le ponemos el alias 'NombreCompleto' para que el resto del código funcione
             const string SQL = @"SELECT 
                             r.Id, 
                             r.FechaRuta, 

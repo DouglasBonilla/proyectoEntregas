@@ -10,12 +10,12 @@ namespace SistemaEntregas.WinForms.RutaView
 {
     public partial class FrmRutaListar : Form
     {
-        // Instancia de la lógica de negocio
+      
         private readonly RutaBL _rutaBL = new RutaBL(new RutaDAL());
         public FrmRutaListar()
         {
             InitializeComponent();
-            // Esto evita errores si la grilla no se ha dibujado aún
+            
             if (dgvRutas != null)
             {
                 dgvRutas.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
@@ -58,11 +58,10 @@ namespace SistemaEntregas.WinForms.RutaView
         {
             if (dgvRutas.CurrentRow != null)
             {
-                // Obtenemos el ID de la fila seleccionada
+               
                 int id = Convert.ToInt32(dgvRutas.CurrentRow.Cells["Id"].Value);
 
-                // Aquí deberías tener un método ObtenerPorId en tu BL/DAL
-                // Si aún no lo tienes, puedes pasar los datos directamente o buscar el objeto
+               
                 Ruta rutaSeleccionada = new Ruta
                 {
                     Id = id,
@@ -100,11 +99,11 @@ namespace SistemaEntregas.WinForms.RutaView
             {
                 try
                 {
-                    // 2. Instanciar lo necesario
+                   
                     HistorialRutaBL historialBL = new HistorialRutaBL(new HistorialRutaDAL());
                     DetalleRutaBL detalleBL = new DetalleRutaBL(new DetalleRutaDAL());
 
-                    // 3. Obtener los detalles de esta ruta para contar estados
+                  
                     DataTable dtDetalles = detalleBL.ListarPorRuta(rutaId);
 
                     int total = dtDetalles.Rows.Count;
@@ -118,7 +117,7 @@ namespace SistemaEntregas.WinForms.RutaView
                         else if (estado == "Devuelto") devueltos++;
                     }
 
-                    // 4. Crear el objeto Historial
+                   
                     HIstorialRutas historial = new HIstorialRutas
                     {
                         RutaId = rutaId,
@@ -136,12 +135,10 @@ namespace SistemaEntregas.WinForms.RutaView
 
                     historialBL.Guardar(historial);
 
-                    // B. Borrar los detalles de la ruta (Hijos)
-                    // Esto es necesario por la restricción FK_Detalle_Rutas que vimos en la imagen 26
+                    
                     detalleBL.EliminarPorRuta(rutaId);
 
-                    // C. Borrar la ruta activa (Padre)
-                    // Ahora que quitaste la FK del historial, SQL te permitirá borrarla sin protestar
+                    
                     _rutaBL.Eliminar(rutaId);
 
                     MessageBox.Show("Ruta finalizada con éxito y movida al historial.", "Éxito",

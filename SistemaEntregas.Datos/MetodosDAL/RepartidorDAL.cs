@@ -40,10 +40,8 @@ namespace SistemaEntregas.Datos.MetodosDAL
             using SqlCommand cmd = new(SQL, cn);
             cmd.Parameters.Add("@Id", SqlDbType.Int).Value = id;
 
-            // Guardamos el resultado: devuelve el número de filas afectadas
             int filasAfectadas = cmd.ExecuteNonQuery();
 
-            // Retorna true si se eliminó al menos una fila
             return filasAfectadas > 0;
         }
 
@@ -82,7 +80,6 @@ namespace SistemaEntregas.Datos.MetodosDAL
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
 
-            // Creamos 'NombreCompleto' uniendo Nombre y Apellido
             const string SQL = "SELECT Id, (Nombre + ' ' + Apellido) AS NombreCompleto FROM Repartidores WHERE Activo = 1";
 
             using SqlDataAdapter da = new SqlDataAdapter(SQL, cn);

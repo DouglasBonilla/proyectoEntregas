@@ -13,19 +13,19 @@ namespace SistemaEntregas.WinForms.PaqueteView
         private readonly ClienteBL _clienteBL = new ClienteBL(new ClienteDAL());
         private Paquete _paquete;
 
-        // Constructor para NUEVO
+       
         public FrmPaqueteEditar()
         {
             InitializeComponent();
             _paquete = new Paquete();
-            txtEstado.Text = "Pendiente"; // Valor inicial
-            txtEstado.Enabled = false;   // No se edita manualmente
+            txtEstado.Text = "Pendiente"; 
+            txtEstado.Enabled = false;   
             CargarCatalogos();
             MapearObjetoAPantalla();
             CargarClientes();
         }
 
-        // Constructor para EDITAR
+        //Editar
         public FrmPaqueteEditar(Paquete paquete)
         {
             InitializeComponent();
@@ -42,14 +42,14 @@ namespace SistemaEntregas.WinForms.PaqueteView
         }
         private void CargarClientes()
         {
-            // 1. Obtener los datos
+           
             var dt = _clienteBL.Listar();
 
-            // 2. Configurar qué se muestra y qué se guarda
-            cmbCliente.DisplayMember = "NombreCompleto"; // Debe existir en el SELECT de SQL
+           
+            cmbCliente.DisplayMember = "NombreCompleto"; 
             cmbCliente.ValueMember = "Id";
 
-            // 3. Al final asignar la fuente de datos
+            
             cmbCliente.DataSource = dt;
         }
 
@@ -80,7 +80,7 @@ namespace SistemaEntregas.WinForms.PaqueteView
 
 
 
-        // Evento opcional para que los cuadros de Latitud/Longitud solo acepten números y punto
+      
         private void txtSoloNumeros_KeyPress(object sender, KeyPressEventArgs e)
         {
             if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar) && (e.KeyChar != '.') && (e.KeyChar != '-'))

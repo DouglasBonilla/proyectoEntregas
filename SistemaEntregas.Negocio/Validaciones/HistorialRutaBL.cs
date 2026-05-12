@@ -10,7 +10,7 @@ namespace SistemaEntregas.Negocio
     {
         private readonly HistorialRutaDAL _historialDAL;
 
-        // Constructor que inyecta el DAL
+      
         public HistorialRutaBL(HistorialRutaDAL historialDAL)
         {
             _historialDAL = historialDAL;

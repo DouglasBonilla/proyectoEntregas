@@ -14,7 +14,7 @@ namespace SistemaEntregas.Negocio.InterfacesBL
         // Método para consultar todas las rutas finalizadas
         DataTable ListarTodo();
 
-        // Opcional: Listar por rango de fechas para reportes
+        // Listar por rango de fechas para reportes
         DataTable ListarPorRangoFecha(DateTime inicio, DateTime fin);
     }
 }

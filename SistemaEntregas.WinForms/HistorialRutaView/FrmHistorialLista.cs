@@ -30,7 +30,7 @@ namespace SistemaEntregas.WinForms.HistorialRutaView
         {
             try
             {
-                // Guardamos los datos en una variable de clase para filtrar en memoria
+                
                 _dtHistorialCompleto = _historialBL.ListarTodo();
                 dgvHistorial.DataSource = _dtHistorialCompleto;
                 FormatearGrid();
@@ -45,7 +45,7 @@ namespace SistemaEntregas.WinForms.HistorialRutaView
         {
             if (dgvHistorial.Columns.Count > 0)
             {
-                // Ocultamos columnas técnicas
+               
                 string[] ocultar = { "Id", "RepartidorId", "EnlaceGoogleMaps", "Observaciones" };
                 foreach (string col in ocultar)
                     if (dgvHistorial.Columns.Contains(col)) dgvHistorial.Columns[col].Visible = false;
@@ -67,15 +67,13 @@ namespace SistemaEntregas.WinForms.HistorialRutaView
 
             try
             {
-                // Aplicamos un filtro al DefaultView del DataTable
-                // Formateamos las fechas al estilo gringo (MM/dd/yyyy) que es el que entiende DataView
+               
                 string filtro = string.Format("FechaCierre >= #{0}# AND FechaCierre <= #{1}#",
                                 dtpDesde.Value.ToString("MM/dd/yyyy 00:00:00"),
                                 dtpHasta.Value.ToString("MM/dd/yyyy 23:59:59"));
 
                 _dtHistorialCompleto.DefaultView.RowFilter = filtro;
 
-                // Actualizamos el contador de resultados (opcional si tienes un label)
                 this.Text = "Historial de Rutas - Encontrados: " + dgvHistorial.Rows.Count;
             }
             catch (Exception ex)

@@ -32,8 +32,7 @@ namespace SistemaEntregas.Negocio.Validaciones
             if (id <= 0)
                 throw new BussinesException("Debe seleccionar una ruta válida.");
 
-            // Aquí podrías validar si la ruta ya tiene paquetes asociados 
-            // antes de permitir su eliminación.
+         
 
             _rutaDAL.Eliminar(id);
         }
@@ -43,8 +42,7 @@ namespace SistemaEntregas.Negocio.Validaciones
             if (id <= 0)
                 throw new BussinesException("ID de ruta no válido para finalizar.");
 
-            // Lógica adicional: Podrías verificar si todos los paquetes 
-            // del detalle ya están marcados como 'Entregados' o 'Devueltos'.
+           
 
             _rutaDAL.FinalizarRuta(id);
         }
@@ -53,7 +51,7 @@ namespace SistemaEntregas.Negocio.Validaciones
         {
             ValidarRuta(ruta);
 
-            // Regla: La fecha de una ruta nueva no puede ser del pasado
+            
             if (ruta.FechaRuta.Date < DateTime.Today)
                 throw new BussinesException("No se puede programar una ruta con una fecha anterior a hoy.");
 
@@ -64,7 +62,7 @@ namespace SistemaEntregas.Negocio.Validaciones
 
         public DataTable ObtenerResumenHoy() => _rutaDAL.ObtenerResumenHoy();
 
-        // --- Validaciones Privadas ---
+       
         private void ValidarRuta(Ruta ruta)
         {
             if (ruta.RepartidorId <= 0)
@@ -76,7 +74,7 @@ namespace SistemaEntregas.Negocio.Validaciones
             if (string.IsNullOrWhiteSpace(ruta.EnlaceGoogleMaps))
                 throw new BussinesException("El enlace de Google Maps es necesario para el seguimiento.");
 
-            // Limpieza
+          
             ruta.Departamento = ruta.Departamento.Trim();
             ruta.EnlaceGoogleMaps = ruta.EnlaceGoogleMaps.Trim();
         }

@@ -30,7 +30,6 @@ namespace SistemaEntregas.Datos.MetodosDAL
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
 
-            // 1. Definimos el SQL dependiendo de si queremos cambiar la clave o no
             string sql;
             if (actualizarPassword)
             {
@@ -52,19 +51,19 @@ namespace SistemaEntregas.Datos.MetodosDAL
 
             using SqlCommand cmd = new(sql, cn);
 
-            // 2. Parámetros comunes
+          
             cmd.Parameters.Add("@Id", SqlDbType.Int).Value = usuario.Id;
             cmd.Parameters.Add("@User", SqlDbType.VarChar).Value = usuario.NombreUsuario;
             cmd.Parameters.Add("@Nombre", SqlDbType.VarChar).Value = usuario.NombreCompleto;
             cmd.Parameters.Add("@RolId", SqlDbType.Int).Value = usuario.RolId;
 
-            // 3. Parámetro condicional (Solo si hay nueva clave)
+        
             if (actualizarPassword)
             {
                 cmd.Parameters.Add("@Pass", SqlDbType.VarChar).Value = GenerarHash(usuario.Clave);
             }
 
-            // 4. Ejecutamos y retornamos true si se afectó una fila
+     
             int filas = cmd.ExecuteNonQuery();
             return filas > 0;
         }
@@ -118,12 +117,12 @@ namespace SistemaEntregas.Datos.MetodosDAL
         {
             Usuario usuario = null;
 
-            // Usamos 'using' para asegurar que la conexión se cierre sola al terminar
+         
             using (SqlConnection cn = new SqlConnection(ConexionDb.Cadena))
             {
                 cn.Open();
 
-                // Consulta con INNER JOIN para traer el NombreRol de la tabla Roles
+     
                 string sql = @"SELECT u.Id, u.NombreUsuario, u.Clave, u.NombreCompleto, u.RolId, r.NombreRol 
                        FROM Usuarios u 
                        INNER JOIN Roles r ON u.RolId = r.Id 
@@ -131,14 +130,14 @@ namespace SistemaEntregas.Datos.MetodosDAL
 
                 using (SqlCommand cmd = new SqlCommand(sql, cn))
                 {
-                    // Evitamos inyección SQL usando parámetros
+                 
                     cmd.Parameters.AddWithValue("@Id", id);
 
                     using (SqlDataReader dr = cmd.ExecuteReader())
                     {
                         if (dr.Read())
                         {
-                            // Mapeamos los datos de la fila al objeto Usuario
+                         
                             usuario = new Usuario
                             {
                                 Id = Convert.ToInt32(dr["Id"]),
@@ -170,7 +169,7 @@ namespace SistemaEntregas.Datos.MetodosDAL
             using SqlConnection cn = new(ConexionDb.Cadena);
             cn.Open();
 
-            // Esta consulta ya sabemos que funciona porque el test de depuración pasó
+           
             const string SQL = @"SELECT u.Id, u.NombreUsuario, u.NombreCompleto, u.RolId, r.NombreRol 
                          FROM Usuarios u 
                          INNER JOIN Roles r ON u.RolId = r.Id 
@@ -184,7 +183,7 @@ namespace SistemaEntregas.Datos.MetodosDAL
 
             if (dr.Read())
             {
-                // Si entra aquí, devolvemos el usuario encontrado
+               
                 return new Usuario
                 {
                     Id = Convert.ToInt32(dr["Id"]),
@@ -195,7 +194,7 @@ namespace SistemaEntregas.Datos.MetodosDAL
                 };
             }
 
-            return null; // Solo si realmente no coincide nada
+            return null; 
         }
 
         public void Editar(Usuario usuario)

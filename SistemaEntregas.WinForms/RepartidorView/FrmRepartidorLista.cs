@@ -13,7 +13,7 @@ namespace SistemaEntregas.WinForms.RepartidorView
         public FrmRepartidorLista()
         {
             InitializeComponent();
-            // Inyección manual de dependencias
+            
             _repartidorBL = new RepartidorBL(new RepartidorDAL());
             CargarGrilla();
         }
@@ -22,15 +22,15 @@ namespace SistemaEntregas.WinForms.RepartidorView
         {
             try
             {
-                // Traemos la lista de la base de datos
+                
                 var lista = _repartidorBL.Listar();
                 dgvRepartidores.DataSource = lista;
 
-                // Configuración estética de la grilla
+                
                 if (dgvRepartidores.Columns["Id"] != null)
                     dgvRepartidores.Columns["Id"].Visible = false;
 
-                // Ajustamos los encabezados para que se vean bien
+                
                 if (dgvRepartidores.Columns["PlacaVehiculo"] != null)
                     dgvRepartidores.Columns["PlacaVehiculo"].HeaderText = "Matrícula";
 

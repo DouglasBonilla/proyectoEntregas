@@ -40,7 +40,7 @@ namespace SistemaEntregas.Negocio.Validaciones
             if (id <= 0)
                 throw new BussinesException("ID de repartidor no válido.");
 
-            // Capturamos el resultado del DAL
+          
             bool exito = _repartidorDAL.Eliminar(id);
 
             if (!exito)
@@ -61,7 +61,7 @@ namespace SistemaEntregas.Negocio.Validaciones
             return _repartidorDAL.ObtenerPorId(id);
         }
 
-        // --- Validaciones Privadas ---
+      
         private void ValidarRepartidor(Repartidor repartidor)
         {
             if (string.IsNullOrWhiteSpace(repartidor.Nombre))
@@ -84,7 +84,7 @@ namespace SistemaEntregas.Negocio.Validaciones
             repartidor.Apellido = repartidor.Apellido.Trim();
             repartidor.Telefono = repartidor.Telefono.Trim();
             repartidor.Vehiculo = repartidor.Vehiculo.Trim();
-            repartidor.Matricula = repartidor.Matricula.Trim().ToUpper(); // Matrículas siempre en mayúsculas
+            repartidor.Matricula = repartidor.Matricula.Trim().ToUpper(); 
         }
     }
 }
