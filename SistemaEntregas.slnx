@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="SistemaEntregas.Datos/SistemaEntregas.Datos.csproj" />
   <Project Path="SistemaEntregas.Entidades/SistemaEntregas.Entidades.csproj" />
+  <Project Path="SistemaEntregas.Negocio/SistemaEntregas.Negocio.csproj" Id="69fa3b21-7b7e-40fc-abc8-d30f7c48fb4f" />
   <Project Path="SistemaEntregas.WinForms/SistemaEntregas.WinForms.csproj" />
 </Solution>

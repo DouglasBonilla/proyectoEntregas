@@ -11,6 +11,7 @@
   <ItemGroup>
     <ProjectReference Include="..\SistemaEntregas.Datos\SistemaEntregas.Datos.csproj" />
     <ProjectReference Include="..\SistemaEntregas.Entidades\SistemaEntregas.Entidades.csproj" />
+    <ProjectReference Include="..\SistemaEntregas.Negocio\SistemaEntregas.Negocio.csproj" />
   </ItemGroup>
 
 </Project>

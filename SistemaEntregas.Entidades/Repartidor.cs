@@ -11,6 +11,7 @@ namespace SistemaEntregas.Entidades
         public string Apellido { get; set; } = "";
         public string Telefono { get; set; } = "";
         public string Vehiculo { get; set; } = "";
+        public string Matricula { get; set; } = "";
         public bool Activo { get; set; } = true;
     }
 }

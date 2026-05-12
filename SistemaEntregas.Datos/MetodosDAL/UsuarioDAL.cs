@@ -27,12 +27,35 @@ namespace SistemaEntregas.Datos.MetodosDAL
         }
         public void Editar(Usuario usuario)
         {
-            throw new NotImplementedException();
+            using SqlConnection cn = new(ConexionDb.Cadena);
+            cn.Open();
+            const string SQL = @"UPDATE Usuarios 
+                         SET NombreUsuario = @User, 
+                             Clave = @Pass, 
+                             NombreCompleto = @Nombre, 
+                             RolId = @RolId 
+                         WHERE Id = @Id";
+
+            using SqlCommand cmd = new(SQL, cn);
+            cmd.Parameters.Add("@User", SqlDbType.VarChar).Value = usuario.NombreUsuario;
+            cmd.Parameters.Add("@Pass", SqlDbType.VarChar).Value = GenerarHash(usuario.Clave);
+            cmd.Parameters.Add("@Nombre", SqlDbType.VarChar).Value = usuario.NombreCompleto;
+            cmd.Parameters.Add("@RolId", SqlDbType.Int).Value = usuario.RolId;
+            cmd.Parameters.Add("@Id", SqlDbType.Int).Value = usuario.Id;
+
+            cmd.ExecuteNonQuery();
         }
 
         public void Eliminar(int id)
         {
-            throw new NotImplementedException();
+            using SqlConnection cn = new(ConexionDb.Cadena);
+            cn.Open();
+            const string SQL = "DELETE FROM Usuarios WHERE Id = @Id";
+
+            using SqlCommand cmd = new(SQL, cn);
+            cmd.Parameters.Add("@Id", SqlDbType.Int).Value = id;
+
+            cmd.ExecuteNonQuery();
         }
 
         public bool ExisteNombreUsuario(string nombreUsuario, int? excluirId = null)

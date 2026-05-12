@@ -5,7 +5,9 @@ namespace SistemaEntregas.Datos.Interfaces
 {
     public interface IRutaDAL
     {
-        int Guardar(Ruta ruta); // Retorna el ID generado para el detalle
+        void Guardar(Ruta ruta);
+        void Editar(Ruta ruta);
+        void Eliminar(int id);
         void FinalizarRuta(int id);
         DataTable Listar();
         DataTable ObtenerResumenHoy();

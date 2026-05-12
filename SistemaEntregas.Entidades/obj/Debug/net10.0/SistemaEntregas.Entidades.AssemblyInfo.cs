@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SistemaEntregas.Entidades")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+88a3d5b2a68f19af2bf232ee028742b8e7fe0bfa")]
 [assembly: System.Reflection.AssemblyProductAttribute("SistemaEntregas.Entidades")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SistemaEntregas.Entidades")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

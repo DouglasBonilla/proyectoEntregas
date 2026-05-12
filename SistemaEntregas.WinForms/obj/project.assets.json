@@ -399,6 +399,20 @@
         "runtime": {
           "bin/placeholder/SistemaEntregas.Entidades.dll": {}
         }
+      },
+      "SistemaEntregas.Negocio/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "SistemaEntregas.Datos": "1.0.0",
+          "SistemaEntregas.Entidades": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/SistemaEntregas.Negocio.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/SistemaEntregas.Negocio.dll": {}
+        }
       }
     }
   },
@@ -991,12 +1005,18 @@
       "type": "project",
       "path": "../SistemaEntregas.Entidades/SistemaEntregas.Entidades.csproj",
       "msbuildProject": "../SistemaEntregas.Entidades/SistemaEntregas.Entidades.csproj"
+    },
+    "SistemaEntregas.Negocio/1.0.0": {
+      "type": "project",
+      "path": "../SistemaEntregas.Negocio/SistemaEntregas.Negocio.csproj",
+      "msbuildProject": "../SistemaEntregas.Negocio/SistemaEntregas.Negocio.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net10.0-windows7.0": [
       "SistemaEntregas.Datos >= 1.0.0",
-      "SistemaEntregas.Entidades >= 1.0.0"
+      "SistemaEntregas.Entidades >= 1.0.0",
+      "SistemaEntregas.Negocio >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -1036,6 +1056,9 @@
             },
             "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Entidades\\SistemaEntregas.Entidades.csproj": {
               "projectPath": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Entidades\\SistemaEntregas.Entidades.csproj"
+            },
+            "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj": {
+              "projectPath": "C:\\Users\\Escobar\\source\\repos\\SistemaEntregas\\SistemaEntregas.Negocio\\SistemaEntregas.Negocio.csproj"
             }
           }
         }
